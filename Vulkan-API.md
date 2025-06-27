@@ -32,22 +32,22 @@ Where as a `Type` has following structure:
 ```
 
 CursorKinds: 
-* `CursorKind.FUNCTION_DECL`: 
-* `CursorKind.PARM_DECL`: 
-* `CursorKind.STRUCT_DECL`: 
-* `CursorKind.FIELD_DECL`: 
-* `CursorKind.ENUM_DECL`: 
-* `CursorKind.ENUM_CONSTANT_DECL`: 
+* `CursorKind.FUNCTION_DECL`: Function declaration
+* `CursorKind.PARM_DECL`: Parameter declaration
+* `CursorKind.STRUCT_DECL`: Struct declaration
+* `CursorKind.FIELD_DECL`: Field declaration
+* `CursorKind.ENUM_DECL`: Enum declaration
+* `CursorKind.ENUM_CONSTANT_DECL`: Enum value declaration
 * `CursorKind.DECL_REF_EXPR`: 
-* `CursorKind.INTEGER_LITERAL`: 
-* `CursorKind.TYPEDEF_DECL`: 
-* `CursorKind.TYPE_REF`: 
+* `CursorKind.INTEGER_LITERAL`: Integer literal declaration
+* `CursorKind.TYPEDEF_DECL`: Typedef declaration
+* `CursorKind.TYPE_REF`: Type refernce declaration
 
 TypeKinds:
-* `TypeKind.POINTER`: 
-* `TypeKind.ELABORATED`: 
-* `TypeKind.CONSTANTARRAY`: 
-* `TypeKind.INT`: 
-* `TypeKind.FLOAT`: 
-* `TypeKind.CHAR_S`:
-* `TypeKind.VOID`: 
+* `TypeKind.POINTER`: Pointer
+* `TypeKind.ELABORATED`: Mostly structs
+* `TypeKind.CONSTANTARRAY`: Array
+* `TypeKind.INT`: Integer
+* `TypeKind.FLOAT`: Float
+* `TypeKind.CHAR_S`: String, Char-Array
+* `TypeKind.VOID`: Void
